@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CS_winapp_leason")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+15ed8153eb5af7ea0ce01481dfc5e738da98b027")]
 [assembly: System.Reflection.AssemblyProductAttribute("CS_winapp_leason")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CS_winapp_leason")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
